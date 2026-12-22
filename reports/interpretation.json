@@ -1,0 +1,93 @@
+{
+  "roc_auc": 0.7628,
+  "pr_auc": 0.4575,
+  "confusion_matrix": [
+    [
+      565461,
+      5294
+    ],
+    [
+      95066,
+      15253
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.8560755275711667,
+      "recall": 0.9907245665828596,
+      "f1-score": 0.918491458496104,
+      "support": 570755.0
+    },
+    "1": {
+      "precision": 0.7423468146201392,
+      "recall": 0.13826267460727526,
+      "f1-score": 0.233108676050311,
+      "support": 110319.0
+    },
+    "accuracy": 0.852644499716624,
+    "macro avg": {
+      "precision": 0.7992111710956529,
+      "recall": 0.5644936205950675,
+      "f1-score": 0.5758000672732075,
+      "support": 681074.0
+    },
+    "weighted avg": {
+      "precision": 0.8376539788348408,
+      "recall": 0.852644499716624,
+      "f1-score": 0.8074745305607586,
+      "support": 681074.0
+    }
+  },
+  "gain_importance": {
+    "ORIGIN": 585830.6469213963,
+    "DEST": 536276.1339085102,
+    "DAY_OF_YEAR": 487010.10416316986,
+    "DAY_OF_MONTH": 226769.6295120716,
+    "DEP_HOUR": 202468.40042710304,
+    "OP_UNIQUE_CARRIER": 193273.321839571,
+    "DAY_OF_WEEK": 162547.01192760468,
+    "YEAR": 144049.4716591835,
+    "DISTANCE": 69136.87680602074,
+    "MONTH": 26416.06204199791,
+    "IS_WEEKEND": 6022.323733091354
+  },
+  "split_importance": {
+    "ORIGIN": 15256,
+    "DEST": 15094,
+    "DAY_OF_YEAR": 9626,
+    "DAY_OF_MONTH": 8533,
+    "DEP_HOUR": 6680,
+    "DISTANCE": 6374,
+    "OP_UNIQUE_CARRIER": 5267,
+    "DAY_OF_WEEK": 5040,
+    "YEAR": 2101,
+    "MONTH": 1284,
+    "IS_WEEKEND": 345
+  },
+  "permutation_importance_ap_drop": {
+    "DAY_OF_YEAR": 0.17941,
+    "YEAR": 0.12448,
+    "ORIGIN": 0.11886,
+    "DEST": 0.11301,
+    "DEP_HOUR": 0.07706,
+    "DAY_OF_MONTH": 0.0744,
+    "DAY_OF_WEEK": 0.0647,
+    "OP_UNIQUE_CARRIER": 0.04388,
+    "DISTANCE": 0.00533,
+    "MONTH": 0.00513,
+    "IS_WEEKEND": 0.00162
+  },
+  "shap_mean_abs": {
+    "YEAR": 0.26294,
+    "DAY_OF_YEAR": 0.24462,
+    "DEP_HOUR": 0.2364,
+    "OP_UNIQUE_CARRIER": 0.19064,
+    "ORIGIN": 0.18471,
+    "DEST": 0.16922,
+    "DAY_OF_WEEK": 0.09867,
+    "DAY_OF_MONTH": 0.09008,
+    "DISTANCE": 0.02784,
+    "MONTH": 0.01072,
+    "IS_WEEKEND": 0.00722
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "overall": {
+    "flights_completed": 3405371,
+    "on_time": 2853773,
+    "delayed": 551597,
+    "delay_rate": 0.162,
+    "delay_pct": 16.2
+  },
+  "by_airline": {
+    "B6": {
+      "delay_rate": 0.2079,
+      "flights": 140101
+    },
+    "G4": {
+      "delay_rate": 0.2032,
+      "flights": 49225
+    },
+    "OH": {
+      "delay_rate": 0.1976,
+      "flights": 134076
+    },
+    "MQ": {
+      "delay_rate": 0.1965,
+      "flights": 144177
+    },
+    "EV": {
+      "delay_rate": 0.1905,
+      "flights": 67528
+    },
+    "F9": {
+      "delay_rate": 0.1897,
+      "flights": 61518
+    },
+    "AS": {
+      "delay_rate": 0.1877,
+      "flights": 118100
+    },
+    "YV": {
+      "delay_rate": 0.1865,
+      "flights": 101373
+    },
+    "OO": {
+      "delay_rate": 0.178,
+      "flights": 388296
+    },
+    "AA": {
+      "delay_rate": 0.1744,
+      "flights": 435610
+    },
+    "UA": {
+      "delay_rate": 0.1673,
+      "flights": 277973
+    },
+    "YX": {
+      "delay_rate": 0.1581,
+      "flights": 156118
+    },
+    "NK": {
+      "delay_rate": 0.1505,
+      "flights": 98328
+    },
+    "9E": {
+      "delay_rate": 0.1474,
+      "flights": 126597
+    },
+    "WN": {
+      "delay_rate": 0.1333,
+      "flights": 620692
+    },
+    "DL": {
+      "delay_rate": 0.1232,
+      "flights": 446390
+    },
+    "HA": {
+      "delay_rate": 0.117,
+      "flights": 39268
+    }
+  },
+  "top_origin_airports_by_volume": {
+    "ATL": {
+      "delay_rate": 0.129,
+      "flights": 181447
+    },
+    "ORD": {
+      "delay_rate": 0.221,
+      "flights": 144727
+    },
+    "DFW": {
+      "delay_rate": 0.1973,
+      "flights": 135362
+    },
+    "DEN": {
+      "delay_rate": 0.1795,
+      "flights": 111096
+    },
+    "CLT": {
+      "delay_rate": 0.1833,
+      "flights": 110531
+    },
+    "LAX": {
+      "delay_rate": 0.1465,
+      "flights": 101634
+    },
+    "PHX": {
+      "delay_rate": 0.1414,
+      "flights": 87581
+    },
+    "IAH": {
+      "delay_rate": 0.1537,
+      "flights": 84955
+    },
+    "LGA": {
+      "delay_rate": 0.1969,
+      "flights": 77786
+    },
+    "SFO": {
+      "delay_rate": 0.1985,
+      "flights": 76544
+    },
+    "LAS": {
+      "delay_rate": 0.1498,
+      "flights": 75660
+    },
+    "DTW": {
+      "delay_rate": 0.1573,
+      "flights": 74176
+    },
+    "MCO": {
+      "delay_rate": 0.1606,
+      "flights": 72528
+    },
+    "MSP": {
+      "delay_rate": 0.1583,
+      "flights": 71583
+    },
+    "BOS": {
+      "delay_rate": 0.184,
+      "flights": 67692
+    },
+    "DCA": {
+      "delay_rate": 0.1726,
+      "flights": 65510
+    },
+    "SEA": {
+      "delay_rate": 0.1703,
+      "flights": 63064
+    },
+    "EWR": {
+      "delay_rate": 0.2237,
+      "flights": 62753
+    },
+    "JFK": {
+      "delay_rate": 0.1622,
+      "flights": 59625
+    },
+    "SLC": {
+      "delay_rate": 0.1343,
+      "flights": 55894
+    }
+  },
+  "worst_origin_airports_5000plus": {
+    "EWR": {
+      "delay_rate": 0.2237,
+      "flights": 62753
+    },
+    "ORD": {
+      "delay_rate": 0.221,
+      "flights": 144727
+    },
+    "HPN": {
+      "delay_rate": 0.2036,
+      "flights": 5399
+    },
+    "SFO": {
+      "delay_rate": 0.1985,
+      "flights": 76544
+    },
+    "DFW": {
+      "delay_rate": 0.1973,
+      "flights": 135362
+    },
+    "LGA": {
+      "delay_rate": 0.1969,
+      "flights": 77786
+    },
+    "GRR": {
+      "delay_rate": 0.1959,
+      "flights": 8989
+    },
+    "MDW": {
+      "delay_rate": 0.192,
+      "flights": 33303
+    },
+    "MSN": {
+      "delay_rate": 0.1918,
+      "flights": 6267
+    },
+    "BOS": {
+      "delay_rate": 0.184,
+      "flights": 67692
+    },
+    "CLT": {
+      "delay_rate": 0.1833,
+      "flights": 110531
+    },
+    "SYR": {
+      "delay_rate": 0.1833,
+      "flights": 6077
+    },
+    "DEN": {
+      "delay_rate": 0.1795,
+      "flights": 111096
+    },
+    "DSM": {
+      "delay_rate": 0.1789,
+      "flights": 7959
+    },
+    "SJU": {
+      "delay_rate": 0.1768,
+      "flights": 13924
+    }
+  },
+  "by_month": [
+    {
+      "label": "2019-Jan",
+      "mean": 0.1859,
+      "count": 565963
+    },
+    {
+      "label": "2019-Feb",
+      "mean": 0.2314,
+      "count": 516314
+    },
+    {
+      "label": "2019-Mar",
+      "mean": 0.1718,
+      "count": 618505
+    },
+    {
+      "label": "2020-Jan",
+      "mean": 0.1373,
+      "count": 599268
+    },
+    {
+      "label": "2020-Feb",
+      "mean": 0.149,
+      "count": 568076
+    },
+    {
+      "label": "2020-Mar",
+      "mean": 0.1,
+      "count": 537244
+    }
+  ],
+  "by_day_of_week": {
+    "1": 0.1502,
+    "2": 0.1368,
+    "3": 0.1569,
+    "4": 0.1894,
+    "5": 0.1867,
+    "6": 0.1551,
+    "7": 0.1544
+  },
+  "by_day_of_month": {
+    "1": 0.1832,
+    "2": 0.1647,
+    "3": 0.1656,
+    "4": 0.1684,
+    "5": 0.1465,
+    "6": 0.2001,
+    "7": 0.1854,
+    "8": 0.1436,
+    "9": 0.1484,
+    "10": 0.1816,
+    "11": 0.1608,
+    "12": 0.1743,
+    "13": 0.2313,
+    "14": 0.1736,
+    "15": 0.1482,
+    "16": 0.1378,
+    "17": 0.1522,
+    "18": 0.1744,
+    "19": 0.1509,
+    "20": 0.1804,
+    "21": 0.1715,
+    "22": 0.1671,
+    "23": 0.1555,
+    "24": 0.1585,
+    "25": 0.1618,
+    "26": 0.1395,
+    "27": 0.1439,
+    "28": 0.1374,
+    "29": 0.0971,
+    "30": 0.1201,
+    "31": 0.149
+  },
+  "by_dep_block": [
+    {
+      "block": "0001-0559",
+      "hour": 0,
+      "delay_rate": 0.0998,
+      "flights": 96309
+    },
+    {
+      "block": "0600-0659",
+      "hour": 6,
+      "delay_rate": 0.0995,
+      "flights": 247379
+    },
+    {
+      "block": "0700-0759",
+      "hour": 7,
+      "delay_rate": 0.1178,
+      "flights": 227853
+    },
+    {
+      "block": "0800-0859",
+      "hour": 8,
+      "delay_rate": 0.1317,
+      "flights": 222972
+    },
+    {
+      "block": "0900-0959",
+      "hour": 9,
+      "delay_rate": 0.1374,
+      "flights": 200573
+    },
+    {
+      "block": "1000-1059",
+      "hour": 10,
+      "delay_rate": 0.151,
+      "flights": 203615
+    },
+    {
+      "block": "1100-1159",
+      "hour": 11,
+      "delay_rate": 0.1526,
+      "flights": 210623
+    },
+    {
+      "block": "1200-1259",
+      "hour": 12,
+      "delay_rate": 0.1612,
+      "flights": 212769
+    },
+    {
+      "block": "1300-1359",
+      "hour": 13,
+      "delay_rate": 0.1682,
+      "flights": 191902
+    },
+    {
+      "block": "1400-1459",
+      "hour": 14,
+      "delay_rate": 0.1808,
+      "flights": 201237
+    },
+    {
+      "block": "1500-1559",
+      "hour": 15,
+      "delay_rate": 0.1806,
+      "flights": 205235
+    },
+    {
+      "block": "1600-1659",
+      "hour": 16,
+      "delay_rate": 0.1928,
+      "flights": 200962
+    },
+    {
+      "block": "1700-1759",
+      "hour": 17,
+      "delay_rate": 0.1976,
+      "flights": 219819
+    },
+    {
+      "block": "1800-1859",
+      "hour": 18,
+      "delay_rate": 0.2085,
+      "flights": 200344
+    },
+    {
+      "block": "1900-1959",
+      "hour": 19,
+      "delay_rate": 0.2033,
+      "flights": 184291
+    },
+    {
+      "block": "2000-2059",
+      "hour": 20,
+      "delay_rate": 0.1966,
+      "flights": 164364
+    },
+    {
+      "block": "2100-2159",
+      "hour": 21,
+      "delay_rate": 0.1859,
+      "flights": 107278
+    },
+    {
+      "block": "2200-2259",
+      "hour": 22,
+      "delay_rate": 0.1625,
+      "flights": 84837
+    },
+    {
+      "block": "2300-2359",
+      "hour": 23,
+      "delay_rate": 0.1393,
+      "flights": 23008
+    }
+  ],
+  "dep_vs_arr_pct": {
+    "dep=0,arr=0": 80.44,
+    "dep=0,arr=1": 4.04,
+    "dep=1,arr=0": 3.36,
+    "dep=1,arr=1": 12.16
+  },
+  "dep_delay_rate": 0.1552,
+  "arr_delay_rate": 0.162,
+  "by_distance_bin": {
+    "<=250": {
+      "delay_rate": 0.1589,
+      "flights": 437260
+    },
+    "251-500": {
+      "delay_rate": 0.1543,
+      "flights": 840720
+    },
+    "501-750": {
+      "delay_rate": 0.1632,
+      "flights": 662279
+    },
+    "751-1000": {
+      "delay_rate": 0.1629,
+      "flights": 524105
+    },
+    "1001-1500": {
+      "delay_rate": 0.1688,
+      "flights": 538051
+    },
+    "1501-2000": {
+      "delay_rate": 0.1682,
+      "flights": 208784
+    },
+    ">2000": {
+      "delay_rate": 0.1698,
+      "flights": 194171
+    }
+  },
+  "cancel_divert_by_month": [
+    {
+      "label": "2019-Jan",
+      "cancel_rate": 0.0286,
+      "divert_rate": 0.0022,
+      "flights": 583985
+    },
+    {
+      "label": "2019-Feb",
+      "cancel_rate": 0.0286,
+      "divert_rate": 0.003,
+      "flights": 533175
+    },
+    {
+      "label": "2019-Mar",
+      "cancel_rate": 0.0199,
+      "divert_rate": 0.0016,
+      "flights": 632074
+    },
+    {
+      "label": "2020-Jan",
+      "cancel_rate": 0.0114,
+      "divert_rate": 0.0019,
+      "flights": 607346
+    },
+    {
+      "label": "2020-Feb",
+      "cancel_rate": 0.0089,
+      "divert_rate": 0.0018,
+      "flights": 574268
+    },
+    {
+      "label": "2020-Mar",
+      "cancel_rate": 0.17,
+      "divert_rate": 0.0012,
+      "flights": 648233
+    }
+  ]
+}

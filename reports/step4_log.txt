@@ -1,0 +1,38 @@
+C:\Users\Sai Sandeep\AppData\Local\Programs\Python\Python312\Lib\site-packages\shap\explainers\_tree.py:578: UserWarning: LightGBM binary classifier with TreeExplainer shap values output has changed to a list of ndarray
+  warnings.warn(
+ROC-AUC: 0.7628 PR-AUC: 0.4575
+Top gain importance:
+ ORIGIN               585831.0
+DEST                 536276.0
+DAY_OF_YEAR          487010.0
+DAY_OF_MONTH         226770.0
+DEP_HOUR             202468.0
+OP_UNIQUE_CARRIER    193273.0
+DAY_OF_WEEK          162547.0
+YEAR                 144049.0
+DISTANCE              69137.0
+MONTH                 26416.0
+Top permutation (AP drop):
+           feature     mean      std
+      DAY_OF_YEAR 0.179407 0.002828
+             YEAR 0.124482 0.004652
+           ORIGIN 0.118857 0.000549
+             DEST 0.113012 0.002589
+         DEP_HOUR 0.077062 0.004019
+     DAY_OF_MONTH 0.074400 0.002064
+      DAY_OF_WEEK 0.064705 0.002897
+OP_UNIQUE_CARRIER 0.043876 0.001450
+         DISTANCE 0.005327 0.000617
+            MONTH 0.005127 0.000291
+Top SHAP mean |value|:
+ YEAR                 0.2629
+DAY_OF_YEAR          0.2446
+DEP_HOUR             0.2364
+OP_UNIQUE_CARRIER    0.1906
+ORIGIN               0.1847
+DEST                 0.1692
+DAY_OF_WEEK          0.0987
+DAY_OF_MONTH         0.0901
+DISTANCE             0.0278
+MONTH                0.0107
+Done.

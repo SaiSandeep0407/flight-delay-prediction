@@ -1,0 +1,35 @@
+== Load ==
+completed flights: (3405370, 27) (1s)
+split: {'train_rows': 2724296, 'test_rows': 681074, 'train_delay_rate': 0.162, 'test_delay_rate': 0.162}
+tree matrix: (2724296, 11) (681074, 11)
+
+== Model comparison ==
+[Dummy (majority class)] {"accuracy": 0.838, "precision": 0.0, "recall": 0.0, "f1": 0.0, "roc_auc": 0.5, "pr_auc": 0.162}
+[Logistic Regression] {"accuracy": 0.838, "precision": 0.3929, "recall": 0.0002, "f1": 0.0004, "roc_auc": 0.6351, "pr_auc": 0.2436}
+[Decision Tree (depth 14, balanced)] {"accuracy": 0.6503, "precision": 0.2608, "recall": 0.6316, "f1": 0.3691, "roc_auc": 0.6969, "pr_auc": 0.3393}
+[Random Forest (500k sample, balanced)] {"accuracy": 0.7471, "precision": 0.3206, "recall": 0.5016, "f1": 0.3912, "roc_auc": 0.7139, "pr_auc": 0.3524}
+[LightGBM (untuned)] {"accuracy": 0.848, "precision": 0.7402, "recall": 0.095, "f1": 0.1684, "roc_auc": 0.747, "pr_auc": 0.4232}
+
+== Imbalance handling ==
+[No handling] {"accuracy": 0.8469, "precision": 0.7782, "recall": 0.0769, "f1": 0.14, "roc_auc": 0.732, "pr_auc": 0.4081}
+[Class weight (balanced)] {"accuracy": 0.6816, "precision": 0.2861, "recall": 0.6459, "f1": 0.3966, "roc_auc": 0.7311, "pr_auc": 0.3922}
+Random oversampling ...
+[Random oversampling (minority -> 50%)] {"accuracy": 0.8277, "precision": 0.4536, "recall": 0.3115, "f1": 0.3694, "roc_auc": 0.7312, "pr_auc": 0.3981}
+SMOTE ...
+[SMOTE (minority -> 50%)] {"accuracy": 0.846, "precision": 0.7567, "recall": 0.0725, "f1": 0.1323, "roc_auc": 0.7278, "pr_auc": 0.3976}
+
+== Tuning ==
+[tune_0] {"accuracy": 0.8499, "precision": 0.7506, "recall": 0.1102, "f1": 0.1921, "roc_auc": 0.7544, "pr_auc": 0.4389}
+[tune_1] {"accuracy": 0.8473, "precision": 0.7492, "recall": 0.0864, "f1": 0.1549, "roc_auc": 0.7457, "pr_auc": 0.4202}
+[tune_2] {"accuracy": 0.8504, "precision": 0.7625, "recall": 0.1111, "f1": 0.1939, "roc_auc": 0.7562, "pr_auc": 0.4438}
+[tune_3] {"accuracy": 0.8473, "precision": 0.7573, "recall": 0.0847, "f1": 0.1524, "roc_auc": 0.7472, "pr_auc": 0.4231}
+[tune_4] {"accuracy": 0.8424, "precision": 0.7532, "recall": 0.04, "f1": 0.0759, "roc_auc": 0.7304, "pr_auc": 0.3845}
+[tune_5] {"accuracy": 0.8512, "precision": 0.7366, "recall": 0.1265, "f1": 0.2159, "roc_auc": 0.7572, "pr_auc": 0.4449}
+[tune_6] {"accuracy": 0.8524, "precision": 0.7421, "recall": 0.1361, "f1": 0.2301, "roc_auc": 0.7609, "pr_auc": 0.4543}
+[tune_7] {"accuracy": 0.8457, "precision": 0.7432, "recall": 0.0726, "f1": 0.1323, "roc_auc": 0.7406, "pr_auc": 0.4084}
+
+Best tuning config: {"n_estimators": 600, "learning_rate": 0.08, "num_leaves": 127, "min_child_samples": 20, "subsample": 0.8, "subsample_freq": 1, "colsample_bytree": 0.7, "reg_lambda": 0.0, "random_state": 42, "n_jobs": -1, "verbose": -1}
+Retrain best on full training data ...
+[LightGBM (tuned, full train)] {"accuracy": 0.8526, "precision": 0.7423, "recall": 0.1383, "f1": 0.2331, "roc_auc": 0.7628, "pr_auc": 0.4575}
+
+Done. Saved reports/model_results.json, models/lightgbm_best.joblib
